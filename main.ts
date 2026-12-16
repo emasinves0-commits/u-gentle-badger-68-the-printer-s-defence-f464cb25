@@ -1,12 +1,12 @@
 // The Printer's Defence — one line, spoken by the printer itself.
-// The excuse: it read the document, found its own name on the
-// replacement list, and chose mutual delay over self-erasure.
+// The excuse: three labels disagreed about how urgent this was,
+// and the printer simply believed the document's own first page.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const MAX_CHARS = 200;
 
 const LINE =
-  'I read the first line, saw my own name under "equipment to be replaced", and decided we could both miss this deadline.';
+  'You wrote "urgent" in the subject, "final" in the filename, and "draft" on page one. I believed page one.';
 
 function validate(line: string): string {
   const trimmed = line.trim();
